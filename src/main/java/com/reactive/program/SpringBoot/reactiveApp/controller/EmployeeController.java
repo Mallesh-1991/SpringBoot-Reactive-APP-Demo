@@ -22,8 +22,8 @@ public class EmployeeController {
 
     @RequestMapping("/employees")
 	public List<Employee> getEmployeeData()  {
-		System.out.println("getEmployeeData ");
-
+    	
+		System.out.println("getEmployeeData .......");
 		return empService.getAllEmployees();
 	}
     
